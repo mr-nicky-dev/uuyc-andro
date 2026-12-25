@@ -81,7 +81,9 @@ Rahasia tertanam (bukan kunci pembayaran):
 ## 7. Proteksi / anti-tamper
 
 - Kode di-obfuscate R8/ProGuard (nama package seperti `p111ha`, `Xb`, `K8`; jadx gagal 307 kelas).
-- Packer/dex loader "jdog" (gaya NetEase): `lib/libarm64-v8a/lib39285EFA.so` (hook ART: `A64HookFunction`, `OriDvm*`, `MakeInMemoryDexElements`, `libjdog.so`, `ll.dex`) + `assets/39285EFA.dex` 72 KB yang terenkripsi (magic `cf774cc7`, bukan DEX valid). Stub: `com.bun.miitmdid.core.JLibrary.SeriailizationString = "stub_liu_0_dex_so:39285EFA@com/jdog;..."`.
+- Packer/dex loader "jdog" (gaya NetEase): `lib/libarm64-v8a/lib39285EFA.so` (hook ART: `A64HookFunction`, `OriDvm*`, `MakeInMemoryDexElements`, `libjdog.so`, `ll.dex`) + `assets/39285EFA.dex` 72 KB. Stub: `com.bun.miitmdid.core.JLibrary.SeriailizationString = "stub_liu_0_dex_so:39285EFA@com/jdog;..."`.
+- `assets/39285EFA.dex` sudah didekripsi. Enkripsinya hanya XOR byte berulang dengan kunci 4 byte `AB 12 34 CD` (0xCD3412AB little-endian). Hasil: DEX valid (`dex\n035`), checksum Adler32 dan SHA-1 cocok, 71.500 byte, 100 class, 469 method. Isinya SDK OAID `com.bun.miitmdid` (MSA, Oppo/Heytap, Asus, Sumsung, Huawei, Meizu, Vivo, Xiaomi), bukan kode utama aplikasi.
+- Alur packer (dari decompile Ghidra): `JNI_OnLoad` mendaftarkan `com/jdog/JLibrary.a()` native ke `__Start_Load_jar__`; `JLibrary.InitEntry` dipanggil dari SDK OAID (`p068e9.C1808u1`); `JLibrary.o0oo0o0` menyalin asset ke `<data>/.../xdata/39285EFA.dex`; `__LoadDexHigh` memuat file itu lewat `makeInMemoryDexElements`. Native juga berisi `RootDetect` (`/data/local/bin/su` dll.) dan `XposedApp` (`de.robv.android.xposed.XposedBridge`).
 - Native pendukung: `libNgModules.so` (modul NetEase), `libnrdsign.so` (sign), `libCtaApiLib.so` (China Telecom), `libsqlcipher.so`, `libmmkv.so`, `libntunisdk.so`, `libmarsxlog.so`, `libsentry*.so`.
 
 ## 8. Catatan keamanan
@@ -102,7 +104,7 @@ Temuan netral (bukan bukti celah):
 - JDK lengkap dipasang lewat paket `openjdk-25-jdk` (sebelumnya hanya JRE, tanpa `javac`).
 - Env yang dipakai untuk REA: `REA_JADX_MCP_JAR`, `REA_APKTOOL_COMMAND`, `GHIDRA_INSTALL_DIR`, `JAVA_HOME=/usr/lib/jvm/java-25-openjdk-amd64`.
 - Manifest/izin/komponen juga diurai dengan androguard 4.1.4. Decompilasi Java dengan jadx 1.5.7.
-- `assets/39285EFA.dex` terenkripsi; JNI_OnLoad di `lib39285EFA.so` mendaftarkan method native `__Start_Load_jar__` pada kelas `com/jdog/JLibrary`. Isi dex terenkripsi belum diungkap; perlu emulasi/runtime.
+- `assets/39285EFA.dex` berhasil didekripsi (XOR kunci 4 byte `AB 12 34 CD`) dan di-decompile (69 file Java). SDK OAID di dalamnya belum dijalankan.
 - Kotlin/Compose berat obfuscation; analisis perilaku runtime tidak dilakukan.
 
 ## 10. File hasil
@@ -115,6 +117,10 @@ Temuan netral (bukan bukti celah):
 - `analysis/overview.json` — ringkasan Ghidra `lib39285EFA.so` (541 procedure, 788 string)
 - `analysis/decompile-jni-onload.json` — kode `JNI_OnLoad` packer
 - `analysis/decompile-start-load-jar.json` — kode `__Start_Load_jar__` packer
+- `analysis/decompile-_Z*.json` — kode fungsi packer lain (`__LoadDexHigh`, `__Init_Environment__`, `_Init_`, `GetAbsoluteEncryptJar`, `__Reflect_Invoke_Java_Init__`)
+- `analysis/snap-lib39285EFA.db` — snapshot Ghidra untuk `lib39285EFA.so`
+- `analysis/unpacked/39285EFA.decrypted.dex` — dex hasil dekripsi
+- `analysis/unpacked/jadx-39285EFA/` — hasil decompile dex OAID (69 file Java)
 - `analysis/dex-summary.json`, `analysis/dex-strings.txt` — ringkasan DEX + seluruh string
 - `analysis/own-classes.json` — 746 kelas milik aplikasi
 - `analysis/network-and-keys.json` — URL/domain/string sensitif
