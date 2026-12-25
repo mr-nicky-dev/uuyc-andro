@@ -6,3 +6,4 @@ analysis/recon/jdog_decrypt
 
 open-recon/jdog-crypto/jdog_crypto
 open-recon/dex-inspect/dex_inspect
+open-recon/bin/
