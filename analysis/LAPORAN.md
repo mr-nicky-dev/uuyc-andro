@@ -83,6 +83,8 @@ Rahasia tertanam (bukan kunci pembayaran):
 - Kode di-obfuscate R8/ProGuard (nama package seperti `p111ha`, `Xb`, `K8`; jadx gagal 307 kelas).
 - Packer/dex loader "jdog" (gaya NetEase): `lib/libarm64-v8a/lib39285EFA.so` (hook ART: `A64HookFunction`, `OriDvm*`, `MakeInMemoryDexElements`, `libjdog.so`, `ll.dex`) + `assets/39285EFA.dex` 72 KB. Stub: `com.bun.miitmdid.core.JLibrary.SeriailizationString = "stub_liu_0_dex_so:39285EFA@com/jdog;..."`.
 - `assets/39285EFA.dex` sudah didekripsi. Enkripsinya hanya XOR byte berulang dengan kunci 4 byte `AB 12 34 CD` (0xCD3412AB little-endian). Hasil: DEX valid (`dex\n035`), checksum Adler32 dan SHA-1 cocok, 71.500 byte, 100 class, 469 method. Isinya SDK OAID `com.bun.miitmdid` (MSA, Oppo/Heytap, Asus, Sumsung, Huawei, Meizu, Vivo, Xiaomi), bukan kode utama aplikasi.
+- Kunci dikonfirmasi dari native: fungsi `XorArray` (`_Z8XorArrayPvjj`, alamat `0xf0d8`) di `lib39285EFA.so` memakai kunci `AB 12 34 CD` dan dipanggil oleh `__UpdateDex__` (`_Z13__UpdateDex__i`). `__UpdateDex__` membaca `<data>/xdata/39285EFA.dex` lalu XOR file itu dengan kunci tersebut. Lihat `analysis/decompile-XorArray.json` dan `analysis/decompile-__UpdateDex__.json`.
+- Pemeriksaan semua file APK (asset, res, lib, dex): hanya `assets/39285EFA.dex` yang terenkripsi. Tidak ada file terenkripsi lain.
 - Alur packer (dari decompile Ghidra): `JNI_OnLoad` mendaftarkan `com/jdog/JLibrary.a()` native ke `__Start_Load_jar__`; `JLibrary.InitEntry` dipanggil dari SDK OAID (`p068e9.C1808u1`); `JLibrary.o0oo0o0` menyalin asset ke `<data>/.../xdata/39285EFA.dex`; `__LoadDexHigh` memuat file itu lewat `makeInMemoryDexElements`. Native juga berisi `RootDetect` (`/data/local/bin/su` dll.) dan `XposedApp` (`de.robv.android.xposed.XposedBridge`).
 - Native pendukung: `libNgModules.so` (modul NetEase), `libnrdsign.so` (sign), `libCtaApiLib.so` (China Telecom), `libsqlcipher.so`, `libmmkv.so`, `libntunisdk.so`, `libmarsxlog.so`, `libsentry*.so`.
 
@@ -118,6 +120,8 @@ Temuan netral (bukan bukti celah):
 - `analysis/decompile-jni-onload.json` — kode `JNI_OnLoad` packer
 - `analysis/decompile-start-load-jar.json` — kode `__Start_Load_jar__` packer
 - `analysis/decompile-_Z*.json` — kode fungsi packer lain (`__LoadDexHigh`, `__Init_Environment__`, `_Init_`, `GetAbsoluteEncryptJar`, `__Reflect_Invoke_Java_Init__`)
+- `analysis/decompile-XorArray.json` — kode `XorArray` (kunci XOR `AB 12 34 CD`)
+- `analysis/decompile-__UpdateDex__.json` — kode `__UpdateDex__` (pemanggil `XorArray`)
 - `analysis/snap-lib39285EFA.db` — snapshot Ghidra untuk `lib39285EFA.so`
 - `analysis/unpacked/39285EFA.decrypted.dex` — dex hasil dekripsi
 - `analysis/unpacked/jadx-39285EFA/` — hasil decompile dex OAID (69 file Java)
