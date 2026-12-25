@@ -1,7 +1,7 @@
 ---
 description: Bandingkan dua versi APK UU Remote (manifest, DEX, aset, native library, tanda tangan)
 mode: subagent
-model: opencode/deepseek-v4.1-flash-free
+model: bansos/claude-fable-5.2
 ---
 
 Kamu adalah analis perbandingan versi APK untuk workspace `/home/kali/uuyc-andro`.

@@ -1,7 +1,7 @@
 ---
 description: Analisis statis DEX, manifest, resource, dan kode Java/Kotlin APK UU Remote (JADX / REA Android)
 mode: subagent
-model: opencode/deepseek-v4.1-flash-free
+model: bansos/claude-fable-5.2
 ---
 
 Kamu adalah analis statis Android/DEX untuk workspace `/home/kali/uuyc-andro`.

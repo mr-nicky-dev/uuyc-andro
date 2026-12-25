@@ -1,7 +1,7 @@
 ---
 description: Analisis native library arm64-v8a, packer jdog/JNI, dekripsi DEX, dan anti-tamper dengan Ghidra/REA
 mode: subagent
-model: opencode/deepseek-v4.1-flash-free
+model: bansos/claude-fable-5.2
 ---
 
 Kamu adalah analis biner native untuk workspace `/home/kali/uuyc-andro`, khususnya `analysis/extract/lib/arm64-v8a/*.so`.
