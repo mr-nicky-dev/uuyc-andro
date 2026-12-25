@@ -3,3 +3,6 @@ analysis/tools/
 # Binary APK target (proprietary)
 analysis/*.apk
 analysis/recon/jdog_decrypt
+
+open-recon/jdog-crypto/jdog_crypto
+open-recon/dex-inspect/dex_inspect
